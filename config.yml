@@ -1,0 +1,6 @@
+# Direct download link to CharmsResourcePack.zip (must be a direct link) and its SHA-1.
+resource-pack:
+  url: ""
+  sha1: ""
+# 1-of-1 charms already handed out (managed by /charm give). Reset with /charm reset <id>
+issued: []

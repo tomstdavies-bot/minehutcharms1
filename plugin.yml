@@ -1,0 +1,20 @@
+name: MinehutCharms
+version: 1.0.0
+main: dev.charms.CharmsPlugin
+api-version: '1.21'
+description: FFA charms with F / Shift+F abilities
+commands:
+  charm:
+    description: Charm admin command
+    usage: /charm <give|list|reset>
+    permission: charms.admin
+  weapon:
+    description: Give custom weapons
+    usage: /weapon <list|give>
+    permission: charms.admin
+  ally:
+    description: Manage your allies (charm abilities help allies and skip them)
+    usage: /ally <add|remove|list> [player]
+permissions:
+  charms.admin:
+    default: op
