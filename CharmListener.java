@@ -16,7 +16,7 @@ import org.bukkit.event.player.PlayerInteractEvent;
 import org.bukkit.event.player.PlayerJoinEvent;
 import org.bukkit.event.player.PlayerMoveEvent;
 import org.bukkit.event.player.PlayerQuitEvent;
-import org.bukkit.event.player.PlayerSwapHandItemEvent;
+import org.bukkit.event.player.PlayerSwapHandItemsEvent;
 import org.bukkit.persistence.PersistentDataType;
 import org.bukkit.potion.PotionEffect;
 import org.bukkit.potion.PotionEffectType;
@@ -30,7 +30,7 @@ public final class CharmListener implements Listener {
 
     /** F = ability 1, Shift+F = ability 2. Only when a charm is already in the OFFHAND. */
     @EventHandler(priority = EventPriority.HIGH)
-    public void onSwap(PlayerSwapHandItemEvent e) {
+    public void onSwap(PlayerSwapHandItemsEvent e) {
         Player p = e.getPlayer();
         Charm c = pl.charmOf(p.getInventory().getItemInOffHand());
         if (c == null) return; // no charm equipped: normal F swap (this is also how you equip: hold it, press F)
